@@ -1,5 +1,5 @@
 context:
-  version: "0.3.0"
+  version: "0.4.0"
   python_min: "3.11"
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/spaday-regular-table/spaday_regular_table-${{ version }}.tar.gz
-  sha256: cee64ec2fca8255d9ecac57fb37456a2aaaf8997edbb588631ac839fe2bc48b2
+  sha256: de634ca5e5329f1132b58645d801f99770184ff3fd7550cc7b90e15dc168c346
 
 build:
   number: 0
